@@ -24,11 +24,22 @@ func TestDeposit(t *testing.T) {
 	cli.logger.Infof("resp:%+v\n", resp)
 }
 
+// {
+// "amount": "2940",
+// "channel_code": "QR_ALIPAY",
+// "client_ip": "10.16.67.114",
+// "notify_url": "https://api-test.logtec.dev/fapi/payment/psp/public/nepay/deposit/back",
+// "order_number": "202602060749370546",
+// "real_name": "jane jane",
+// "return_url": "https://cpta.supermarkets.com",
+// "sign": "bbfbfec858d6d9700931cb3c368b588e",
+// "username": "CPT01"
+// }
 func GenDepositRequestDemo() NePayDepositReq {
 	return NePayDepositReq{
-		Amount:      "1200.00",
-		OrderNumber: "202602058352366725",
-		RealName:    "张三",
-		ClientIp:    "127.0.0.1",
+		Amount:      "2940",
+		OrderNumber: "2026020583523667257",
+		RealName:    "jane jane",
+		ClientIp:    "10.16.67.114",
 	}
 }

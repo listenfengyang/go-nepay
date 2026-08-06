@@ -40,15 +40,16 @@ func TestCallback(t *testing.T) {
 	cli.logger.Infof("resp:%+v\n", err)
 }
 
+// {\"data\":{\"order_number\":\"202602060808160273\",\"system_order_number\":\"GX20260206140816639893\",\"username\":\"CPT01\",\"amount\":\"2205.00\",\"status\":5,\"sign\":\"3edd86a4daf46ccac3b4b28296f282f7\"},\"http_status_code\":200,\"error_code\":0,\"message\":\"\\u5f02\\u6b65\\u56de\\u8c03\"}
 func GenCallbackRequestDemo() NePayCallbackReq {
 	return NePayCallbackReq{
 		Data: CallbackData{
-			OrderNumber:       "20260205835236672",
-			SystemOrderNumber: "GX20260205085851633762",
-			UserName:          "CPT02",
-			Amount:            "1100.00",
+			OrderNumber:       "202602060808160273",
+			SystemOrderNumber: "GX20260206140816639893",
+			UserName:          "CPT01",
+			Amount:            "2205.00",
 			Status:            5,
-			Sign:              "e73afcb8e47df8dcebec0239bd667b51",
+			Sign:              "3edd86a4daf46ccac3b4b28296f282f7",
 		},
 		HttpStatusCode: 200,
 		ErrorCode:      0,
